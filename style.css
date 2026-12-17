@@ -1,0 +1,99 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: system-ui, -apple-system, sans-serif;
+}
+
+body {
+  background: #0f172a;
+  color: #f8fafc;
+  padding: 12px;
+  max-width: 540px;
+  margin: 0 auto;
+}
+
+.card {
+  background: #1e293b;
+  border: 1px solid #334155;
+  border-radius: 12px;
+  padding: 14px;
+  margin-bottom: 12px;
+}
+
+h1 {
+  font-size: 1.1rem;
+  margin-bottom: 6px;
+}
+
+.status {
+  font-size: 0.85rem;
+  color: #94a3b8;
+  margin-bottom: 10px;
+}
+
+.status.ok { color: #4ade80; }
+.status.err { color: #f87171; }
+
+.row {
+  display: flex;
+  gap: 8px;
+  margin-top: 8px;
+}
+
+input[type="text"],
+input[type="password"] {
+  flex: 1;
+  padding: 10px 12px;
+  border-radius: 8px;
+  border: 1px solid #475569;
+  background: #0f172a;
+  color: #f8fafc;
+  font-size: 1rem;
+}
+
+button {
+  padding: 10px 14px;
+  border: none;
+  border-radius: 8px;
+  background: #0284c7;
+  color: #fff;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+button:active { opacity: 0.85; }
+button.secondary { background: #334155; }
+
+#screen-view {
+  width: 100%;
+  border-radius: 8px;
+  background: #020617;
+  display: block;
+  min-height: 160px;
+  object-fit: contain;
+}
+
+.touchpad {
+  height: 170px;
+  background: #0f172a;
+  border: 2px dashed #475569;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #64748b;
+  font-size: 0.9rem;
+  margin-top: 10px;
+  touch-action: none;
+  user-select: none;
+}
+
+.grid-4 {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 6px;
+  margin-top: 8px;
+}
+
+.hidden { display: none; }
